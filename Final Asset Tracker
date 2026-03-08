@@ -1,0 +1,75 @@
+# final_asset_tracker.md
+
+# IndieFolio Visual Sprint — Final Asset Tracker
+**Creator:** Nandini Pradhan | **Sprint:** Mar 7–11, 2026 | **Target:** 60 Assets
+
+| Category | Submitted | Approved | Simple (70%) | Mid (20%) | Complex (10%) | Est. Payout (₹) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Current Progress** | 5/60 | 5 | 5/42 | 0/12 | 0/6 | ₹10,000+ |
+
+---
+
+## 📅 Production Schedule & List
+
+| # | File Name | Category | Type | Complexity | PSD ✓ | Status | Day |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **01** | `Asset_001_TexturedDaisy` | Digital Art | Sticker | Simple | Yes | Approved | Day 1 |
+| **02** | `Asset_002_SketchyGhost` | Digital Art | Sticker | Simple | Yes | Approved | Day 1 |
+| **03** | `Asset_003_HanddrawnMug` | Illustration | Object | Simple | Yes | Approved | Day 1 |
+| **04** | `Asset_004_OrganicLeaf` | Illustration | Icon | Simple | Yes | Approved | Day 1 |
+| **05** | `Asset_005_PaintedStar` | Digital Art | Icon | Simple | Yes | Approved | Day 1 |
+| **06** | `Asset_006_NatureLeaf` | Digital Art | Icon | Simple | Yes | Pending | Day 1 |
+| **07** | `Asset_007_SynthSun` | Digital Art | Icon | Simple | Yes | Pending | Day 1 |
+| **08** | `Asset_008_GeometricCloud` | Digital Art | Icon | Simple | Yes | Pending | Day 1 |
+| **09** | `Asset_009_RainDrops` | Digital Art | Icon | Simple | Yes | Pending | Day 1 |
+| **10** | `Asset_010_PizzaSticker` | Digital Art | Sticker | Simple | Yes | Pending | Day 2 |
+| **11** | `Asset_011_SushiSticker` | Digital Art | Sticker | Simple | Yes | Pending | Day 2 |
+| **12** | `Asset_012_RamenSticker` | Digital Art | Sticker | Simple | Yes | Pending | Day 2 |
+| **13** | `Asset_013_TravelLuggage`| Illustration | Icon | Simple | Yes | Pending | Day 2 |
+| **14** | `Asset_014_TravelMap` | Illustration | Icon | Simple | Yes | Pending | Day 2 |
+| **15** | `Asset_015_TravelCamera` | Illustration | Icon | Simple | Yes | Pending | Day 2 |
+| **16** | `Asset_016_PassportIcon` | Illustration | Icon | Simple | Yes | Pending | Day 2 |
+| **17** | `Asset_017_CompassIcon` | Illustration | Icon | Simple | Yes | Pending | Day 2 |
+| **18** | `Asset_018_GlobeIcon` | Illustration | Icon | Simple | Yes | Pending | Day 2 |
+| **19** | `Asset_019_EmojiHappy` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **20** | `Asset_020_EmojiSad` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **21** | `Asset_021_EmojiLove` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **22** | `Asset_022_EmojiCool` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **23** | `Asset_023_EmojiLaugh` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **24** | `Asset_024_EmojiWink` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **25** | `Asset_025_EmojiAngry` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **26** | `Asset_026_EmojiShock` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **27** | `Asset_027_EmojiSleep` | Digital Art | Emoji | Simple | Yes | Pending | Day 3 |
+| **28** | `Asset_028_EmojiThink` | Digital Art | Emoji | Simple | Yes | Pending | Day 4 |
+| **29** | `Asset_029_BadgeStar` | Digital Art | Badge | Simple | Yes | Pending | Day 4 |
+| **30** | `Asset_030_BadgeRibbon` | Digital Art | Badge | Simple | Yes | Pending | Day 4 |
+| **31** | `Asset_031_BadgeShield` | Digital Art | Badge | Simple | Yes | Pending | Day 4 |
+| **32** | `Asset_032_LoadingCircle`| Digital Art | Icon | Simple | Yes | Pending | Day 4 |
+| **33** | `Asset_033_BatteryFull` | Digital Art | Icon | Simple | Yes | Pending | Day 4 |
+| **34** | `Asset_034_CommandBox` | Digital Art | Icon | Simple | Yes | Pending | Day 4 |
+| **35** | `Asset_035_MailIcon` | Digital Art | Icon | Simple | Yes | Pending | Day 4 |
+| **36** | `Asset_036_RocketMini` | Digital Art | Icon | Simple | Yes | Pending | Day 4 |
+| **37** | `Asset_037_FolderNeon` | Digital Art | Icon | Simple | Yes | Pending | Day 5 |
+| **38** | `Asset_038_CrystalNeon` | Digital Art | Object | Simple | Yes | Pending | Day 5 |
+| **39** | `Asset_039_GearNeon` | Digital Art | Icon | Simple | Yes | Pending | Day 5 |
+| **40** | `Asset_040_WifiNeon` | Digital Art | Icon | Simple | Yes | Pending | Day 5 |
+| **41** | `Asset_041_DiamondNeon` | Digital Art | Object | Simple | Yes | Pending | Day 5 |
+| **42** | `Asset_042_AnchorNeon` | Digital Art | Icon | Simple | Yes | Pending | Day 5 |
+| **43** | `Asset_043_AbstractPoster`| Poster | Art | Mid | Yes | Pending | Day 3 |
+| **44** | `Asset_044_ReadingChar` | Illustration | Spot | Mid | Yes | Pending | Day 3 |
+| **45** | `Asset_045_ExplorerHolo` | Illustration | Spot | Mid | Yes | Pending | Day 3 |
+| **46** | `Asset_046_CyberGarden` | Digital Art | Set | Mid | Yes | Pending | Day 4 |
+| **47** | `Asset_047_DataFlowCube` | Digital Art | Spot | Mid | Yes | Pending | Day 4 |
+| **48** | `Asset_048_RetroConsole` | Digital Art | Object | Mid | Yes | Pending | Day 4 |
+| **49** | `Asset_049_NeonMaskPort` | Digital Art | Spot | Mid | Yes | Pending | Day 5 |
+| **50** | `Asset_050_UrbanDrone` | Digital Art | Object | Mid | Yes | Pending | Day 5 |
+| **51** | `Asset_051_AstroFloat` | Illustration | Spot | Mid | Yes | Pending | Day 5 |
+| **52** | `Asset_052_ModularSynth` | Digital Art | Object | Mid | Yes | Pending | Day 5 |
+| **53** | `Asset_053_RobotOrb` | digital Art | Spot | Mid | Yes | Pending | Day 5 |
+| **54** | `Asset_054_PortalGate` | Digital Art | Spot | Mid | Yes | Pending | Day 5 |
+| **55** | `Asset_055_NightSkyPost` | Poster | Scene | Complex | Yes | Pending | Day 4 |
+| **56** | `Asset_056_SpringGarden` | Illustration | Scene | Complex | Yes | Pending | Day 4 |
+| **57** | `Asset_057_GridCity` | Poster | Scene | Complex | Yes | Pending | Day 5 |
+| **58** | `Asset_058_NatureForest` | Illustration | Scene | Complex | Yes | Pending | Day 5 |
+| **59** | `Asset_059_RetroCarPost` | Poster | Scene | Complex | Yes | Pending | Day 5 |
+| **60** | `Asset_060_DataLibrary` | Poster | Scene | Complex | Yes | Pending | Day 5 |

@@ -1,0 +1,28 @@
+# production_guide_revised.md
+
+# Visual Sprint: "Textured & Hand-Drawn" Production Guide
+
+To match the demo repository precisely, emphasize **texture**, **visible brush strokes**, and **hand-drawn line work**.
+
+## 🎨 Style Constraints
+1.  **Linework:** Use a "Rough Charcoal" or "Dry Ink" brush. Avoid perfectly smooth vector lines.
+2.  **Texture:** Add a subtle "Noise" or "Grain" layer at the top (Soft Light mode, 5–10% opacity).
+3.  **Colors:** slightly muted, organic palettes. Use gradients sparingly; prefer "painted" transitions.
+
+## 📋 Revised Production Sample (First 5)
+Follow this map for your first 5 assets to ensure they feel like they belong in the demo repo:
+
+| Asset ID | Name | Core Style | Color Palette |
+| :--- | :--- | :--- | :--- |
+| **001** | `Textured_Daisy` | Bold Outline, Flat Color | Orange, White, Green |
+| **002** | `Sketchy_Ghost` | Soft Chalky Lines | Pale Blue, Charcoal |
+| **003** | `Handdrawn_Mug` | Textured Ceramic Look | Earthy Terracotta, Cream |
+| **004** | `Organic_Leaf` | Gouache Paint Texture | Deep Forest Green |
+| **005** | `Night_Star` | Soft Glowing Pastel | Deep Navy, Soft Yellow |
+
+## 🛠 Required Layers (PSD)
+*Every file must have these 4 layers to pass review:*
+1.  **Grain Overlay:** (Top layer for consistency)
+2.  **Detail/Line Art:** (Rough, hand-drawn lines)
+3.  **Color Base:** (Painted or textured fills)
+4.  **Background/Canvas:** (Paper-texture or solid color)
